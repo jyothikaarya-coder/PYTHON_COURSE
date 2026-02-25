@@ -18,4 +18,5 @@ if st.button("calculate"):
        st.write(f"modulus of two numbers is {a%b}")
     elif c=="pow":
        st.write(f"power of two numbers is {a**b}")
-    st.snow()
+    st.balloons()
+
